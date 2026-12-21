@@ -17,7 +17,7 @@
 
 I'm Nishant, Year 2 Computer Systems Engineering at ISMT College (University of Sunderland). I build backend APIs and the Docker/CI plumbing around them, and I'm learning React properly instead of pretending I already know it.
 
-Most of my time right now goes to one thing: [Avsar](https://avsar-a92g.onrender.com), a site that lists hackathons, internships and open-source programs for Nepali students with deadlines in Nepal time. I built it after nearly applying to internships that turned out to be final-year-only, and after learning PayPal can't receive money in Nepal. Those traps should be on the card, not in the fine print.
+Most of my time right now goes to one thing: [DeadlineDai](https://avsar-a92g.onrender.com), a site that lists hackathons, internships and open-source programs for Nepali students with deadlines in Nepal time. I built it after nearly applying to internships that turned out to be final-year-only, and after learning PayPal can't receive money in Nepal. Those traps should be on the card, not in the fine print.
 
 I'm open to remote internships and junior full-stack or DevOps roles. I'd rather show you a live project with its limits stated plainly than a polished list of buzzwords.
 
@@ -25,7 +25,7 @@ I'm open to remote internships and junior full-stack or DevOps roles. I'd rather
 
 ### Featured builds
 
-- **[Avsar अवसर](https://github.com/nishu0403/avsar-nepal)** ([live](https://avsar-a92g.onrender.com)) — my flagship. 26 hand-checked opportunities for Nepali students, deadlines in NPT, eligibility and payout notes on every card. Node/Express + SQLite, Docker, CI, 23 tests. Free hosting sleeps, so first load can be slow. That limit is stated on the site too.
+- **[DeadlineDai](https://github.com/nishu0403/avsar-nepal)** ([live](https://avsar-a92g.onrender.com)) — my flagship. Deadline Dai le samjhaunchha. 26 hand-checked opportunities for Nepali students, deadlines in NPT, eligibility and payout notes on every card. Node/Express + SQLite, Docker, CI, 30 tests. Free hosting sleeps, so first load can be slow. That limit is stated on the site too.
 
 - **Recipe Collection REST API** — Node.js, Express.js, and SQLite with full CRUD, 25 automated tests (Jest + Supertest), API documentation, and database design
 - **CI/CD Pipeline** — Hugo site deployed through GitHub Actions and Netlify
@@ -71,7 +71,7 @@ I'm open to remote internships and junior full-stack or DevOps roles. I'd rather
 
 ### What I'm working on now
 
-Avsar, mostly. Keeping its listings verified, adding deadline reminders, then a React frontend when I can build one I actually understand. Alongside that: open-source contributions (OWASP Nest is my GSoC 2027 target), two hackathons in January 2027, and Docker/Linux depth. DSA practice when classes allow, which is less often than I'd like.
+DeadlineDai, mostly. Keeping its listings verified, adding deadline reminders, then a React frontend when I can build one I actually understand. Alongside that: open-source contributions (OWASP Nest is my GSoC 2027 target), two hackathons in January 2027, and Docker/Linux depth. DSA practice when classes allow, which is less often than I'd like.
 
 ---
 

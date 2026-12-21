@@ -26,6 +26,8 @@ I'm a second-year Computer Systems Engineering student who builds full-stack web
 
 ### Featured Builds
 
+- **[Avsar — Opportunities for Nepali Students](https://github.com/nishu0403/avsar-nepal)** ⭐ Flagship: curated hackathons, internships, open-source programs and bug bounties filtered for Nepali students — deadlines in Nepal time, eligibility & payout notes. Node.js/Express + SQLite API, web frontend, Docker, 19 automated tests, 26 verified listings
+
 - **Recipe Collection REST API** — Node.js, Express.js, and SQLite with full CRUD, 25 automated tests (Jest + Supertest), API documentation, and database design
 - **CI/CD Pipeline** — Hugo site deployed through GitHub Actions and Netlify
 - **Esports Tournament Management System** — PHP and MySQL with full CRUD and an admin panel

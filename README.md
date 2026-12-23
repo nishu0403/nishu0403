@@ -1,84 +1,47 @@
-<h1 align="center">Hi, I'm Nishant Pandey</h1>
-<h3 align="center">Full-Stack Developer & DevOps Enthusiast</h3>
-<p align="center">Year 2 · BSc (Hons) Computer Systems Engineering · University of Sunderland · ISMT College</p>
+![Nishant Pandey. I build tools for students in Nepal and the plumbing underneath them.](assets/banner.svg)
 
-<p align="center">
-  <a href="https://github.com/nishu0403">
-    <img src="https://img.shields.io/github/followers/nishu0403?label=Followers&style=social" alt="GitHub followers" />
-  </a>
-  <a href="https://www.linkedin.com/in/nishant-pandey-a45998280/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+Year 2 BSc (Hons) Computer Systems Engineering, University of Sunderland at ISMT College, Nepal. Full-stack and DevOps direction. Open to remote internships, junior roles, and freelance work.
 
----
+I build backend APIs and the Docker/CI plumbing around them. I'm learning React properly instead of pretending I already know it.
 
-### About me
+![Proof so far: DeadlineDai 30 of 30 tests live, Chowkidar 24 overnight passes with Sonar gate passed, one Docker docs PR open](assets/stats.svg)
 
-I'm Nishant, Year 2 Computer Systems Engineering at ISMT College (University of Sunderland). I build backend APIs and the Docker/CI plumbing around them, and I'm learning React properly instead of pretending I already know it.
+## Selected work
 
-Most of my time right now goes to one thing: [DeadlineDai](https://avsar-a92g.onrender.com), a site that lists hackathons, internships and open-source programs for Nepali students with deadlines in Nepal time. I built it after nearly applying to internships that turned out to be final-year-only, and after learning PayPal can't receive money in Nepal. Those traps should be on the card, not in the fine print.
+**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 30/30 tests
+Hackathons, internships, and open-source programs for Nepali students, with deadlines in Nepal time. Every card answers the question listings usually hide: can someone in Nepal actually apply, and how would they get paid? I built it after nearly applying to final-year-only internships and learning PayPal can't receive money in Nepal. Those traps belong on the card, not in the fine print. 26 hand-checked listings so far.
+Honest limits: free hosting sleeps, so first load can take about 50 seconds. Deadline-alert signup exists but emails aren't sending yet. The database isn't persistent yet, so that's next before I push it to more students.
 
-I'm open to remote internships and junior full-stack or DevOps roles. I'd rather show you a live project with its limits stated plainly than a polished list of buzzwords.
+**[Chowkidar](https://github.com/nishu0403/chowkidar)** · WeMakeDevs Night Shift · 17/17 tests · SonarQube gate passed
+An overnight watchman for my own repos. Every 15 minutes it checks my live site, GitHub CI, README drift, and deadlines closing within a week. Deterministic checks gather evidence first; two local agents (Ollama qwen2.5:3b) only explain it, and an unknown check can never read as a quiet night. I caught that bug in my own first report. My GPU crashed the model with a CUDA error, so it runs on CPU, and a pass still finishes in well under a minute. Kill it mid-pass and it resumes from checkpoints. That already saved my first real pass. Then it ran the full shift while I slept: Dec 22, 9:27 PM to Dec 23, 3:27 AM Nepal time, 24 passes, 0 failed. Two passes caught real problems, Render cold-start timeouts around 11:12 PM, and the site recovered by the next pass. No unknowns dressed up as a quiet night. SonarQube quality gate passed on the final commit, A/A/A, 0 issues. Submitting it to Night Shift today, Dec 23. Not submitted yet as I write this.
 
----
+**Recipe Collection REST API** · 25 tests
+Node, Express, SQLite. Full CRUD, Jest + Supertest, API docs. Coursework-sized, but tested like I meant it.
 
-### Featured builds
+Smaller builds: Hugo site through GitHub Actions and Netlify CI/CD, a PHP/MySQL esports tournament system, a C# car-rental app, WordPress under Docker Compose.
 
-- **[DeadlineDai](https://github.com/nishu0403/avsar-nepal)** ([live](https://avsar-a92g.onrender.com)) — my flagship. Deadline Dai le samjhaunchha. 26 hand-checked opportunities for Nepali students, deadlines in NPT, eligibility and payout notes on every card. Node/Express + SQLite, Docker, CI, 30 tests. Free hosting sleeps, so first load can be slow. That limit is stated on the site too.
+## Open source
 
-- **Recipe Collection REST API** — Node.js, Express.js, and SQLite with full CRUD, 25 automated tests (Jest + Supertest), API documentation, and database design
-- **CI/CD Pipeline** — Hugo site deployed through GitHub Actions and Netlify
-- **Esports Tournament Management System** — PHP and MySQL with full CRUD and an admin panel
-- **Car Rental Desktop Application** — C# application with database integration and booking management
-- **Containerised WordPress Environment** — WordPress running with Docker Compose
+- **Docker** · [docker/docs #27013](https://github.com/docker/docs/pull/27013) · open, checks green, awaiting review. The retired cheatsheet PDF URL 404s; my PR redirects it to `/learn/` with the other retired `/get-started/` URLs. One line. First contribution to a company that size, not merged yet, and I won't call it merged until it is.
+- **Vercel** · [vercel/ai #26627](https://github.com/vercel/ai/issues/26627) · claim posted, waiting on a maintainer before I open the PR. Their contributing guide asks for that order, so I'm following it. The fix is ready on my side.
+- OWASP Nest is my GSoC 2027 target. Early days there.
 
----
+## Bug hunting, just started
 
-### Tech Stack
+Set up Dec 22: PortSwigger Academy, Burp Suite, HackerOne and Bugcrowd accounts. 4 SQL injection labs solved so far, which mostly taught me how much I don't know yet. Labs first, in-scope targets only, no programs joined until the basics stop being new.
 
-**Backend & Databases**
+## Skills
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" />
-</p>
+![Skills by area: backend, DevOps, frontend](assets/skills.svg)
 
-**Frontend**
+## Now
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+Submitting Chowkidar to Night Shift today, Dec 23. Then DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
 
-**DevOps & Tools**
+## Contact
 
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/nishant-pandey-a45998280) · [GitHub](https://github.com/nishu0403) · pandeynishant255@gmail.com
 
----
-
-### What I'm working on now
-
-DeadlineDai, mostly. Keeping its listings verified, adding deadline reminders, then a React frontend when I can build one I actually understand. Alongside that: open-source contributions (OWASP Nest is my GSoC 2027 target), two hackathons in January 2027, and Docker/Linux depth. DSA practice when classes allow, which is less often than I'd like.
-
----
-
-### Connect With Me
-
-- LinkedIn: [linkedin.com/in/nishant-pandey-a45998280](https://www.linkedin.com/in/nishant-pandey-a45998280/)
-- GitHub: [github.com/nishu0403](https://github.com/nishu0403)
-- Email: pandeynishant255@gmail.com
+Hiring for remote full-stack or DevOps work? My inbox is open.
 
 > If a number on this page is wrong, I want to know. I check my work against reality, same as my football predictions.

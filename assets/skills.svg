@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Skills by area: backend Node Express PHP C sharp MySQL SQLite; DevOps Docker GitHub Actions Linux Render; frontend HTML CSS JavaScript, learning React.">
+  <rect width="1000" height="170" rx="14" fill="#101828"/>
+  <text x="36" y="40" font-family="Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#f5b942">WHAT I ACTUALLY USE</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="36" y="78" font-size="16" font-weight="700" fill="#ffffff">Backend</text>
+    <text x="36" y="104" font-size="15" fill="#c7d2e8">Node.js · Express · PHP · C#</text>
+    <text x="36" y="128" font-size="15" fill="#c7d2e8">MySQL · SQLite · REST APIs</text>
+    <text x="380" y="78" font-size="16" font-weight="700" fill="#ffffff">DevOps</text>
+    <text x="380" y="104" font-size="15" fill="#c7d2e8">Docker · Compose · GitHub Actions</text>
+    <text x="380" y="128" font-size="15" fill="#c7d2e8">Linux · Render · Netlify · CI checks</text>
+    <text x="720" y="78" font-size="16" font-weight="700" fill="#ffffff">Frontend</text>
+    <text x="720" y="104" font-size="15" fill="#c7d2e8">HTML · CSS · JavaScript</text>
+    <text x="720" y="128" font-size="15" fill="#f5b942">React: learning, not claiming</text>
+  </g>
+</svg>

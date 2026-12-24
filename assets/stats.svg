@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Proof so far: DeadlineDai live with 30 of 30 tests, Chowkidar 24 overnight passes and Sonar quality gate passed, 21 of 21 Chowkidar tests.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Proof so far: DeadlineDai live with 40 of 40 tests, Chowkidar 24 overnight passes and Sonar quality gate passed, 21 of 21 Chowkidar tests.">
   <rect width="1000" height="150" rx="14" fill="#101828"/>
   <text x="36" y="40" font-family="Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#f5b942">PROOF, NOT PROMISES</text>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="36" y="84" font-size="30" font-weight="700" fill="#ffffff">30/30</text>
+    <text x="36" y="84" font-size="30" font-weight="700" fill="#ffffff">40/40</text>
     <text x="36" y="112" font-size="15" fill="#c7d2e8">DeadlineDai tests, live site</text>
     <text x="290" y="84" font-size="30" font-weight="700" fill="#ffffff">Gate passed</text>
     <text x="290" y="112" font-size="15" fill="#c7d2e8">Chowkidar, SonarQube A / A / A</text>

@@ -4,11 +4,11 @@ Year 2 BSc (Hons) Computer Systems Engineering, University of Sunderland at ISMT
 
 I build backend APIs and the Docker/CI plumbing around them. I'm learning React properly instead of pretending I already know it.
 
-![Proof so far: DeadlineDai 30 of 30 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
+![Proof so far: DeadlineDai 40 of 40 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
 
 ## Selected work
 
-**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 30/30 tests
+**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 40/40 tests
 Hackathons, internships, and open-source programs for Nepali students, with deadlines in Nepal time. Every card answers the question listings usually hide: can someone in Nepal actually apply, and how would they get paid? I built it after nearly applying to final-year-only internships and learning PayPal can't receive money in Nepal. Those traps belong on the card, not in the fine print. 26 hand-checked listings so far.
 Honest limits: free hosting sleeps, so first load can take about 50 seconds. Deadline-alert signup exists but emails aren't sending yet. The database isn't persistent yet, so that's next before I push it to more students.
 
@@ -36,7 +36,7 @@ Set up Dec 22: PortSwigger Academy, Burp Suite, HackerOne and Bugcrowd accounts.
 
 ## Now
 
-DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
+DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. Applied for my own domain, pandeynishant.com.np, on Dec 24 — registry approval pending, so the portfolio site for it is being built while I wait. nishantpandey.com.np was already taken by another Nishant Pandey, which is fair enough. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
 
 ## Contact
 

@@ -4,12 +4,12 @@ Year 2 BSc (Hons) Computer Systems Engineering, University of Sunderland at ISMT
 
 I build backend APIs and the Docker/CI plumbing around them. I'm learning React properly instead of pretending I already know it.
 
-![Proof so far: DeadlineDai 40 of 40 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
+![Proof so far: DeadlineDai 55 of 55 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
 
 ## Selected work
 
-**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 40/40 tests
-Hackathons, internships, and open-source programs for Nepali students, with deadlines in Nepal time. Every card answers the question listings usually hide: can someone in Nepal actually apply, and how would they get paid? I built it after nearly applying to final-year-only internships and learning PayPal can't receive money in Nepal. Those traps belong on the card, not in the fine print. 26 hand-checked listings so far.
+**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 55/55 tests
+Hackathons, internships, and open-source programs for Nepali students, with deadlines in Nepal time. Every card answers the question listings usually hide: can someone in Nepal actually apply, and how would they get paid? I built it after nearly applying to final-year-only internships and learning PayPal can't receive money in Nepal. Those traps belong on the card, not in the fine print. 26 hand-checked listings so far. On Dec 24 I added a "check before you pay" checker behind it: paste a consultancy pitch and it flags the exact phrases that should stop you, with a STOP, CAUTION, or UNKNOWN verdict. It never says "safe" — a text scan can't know that, and pretending otherwise is how students lose money. The homepage paste box is still landing, so I'm not calling that part student-ready yet.
 Honest limits: free hosting sleeps, so first load can take about 50 seconds. Deadline-alert signup exists but emails aren't sending yet. The database isn't persistent yet, so that's next before I push it to more students.
 
 **[Chowkidar](https://github.com/nishu0403/chowkidar)** · WeMakeDevs Night Shift · 21/21 tests

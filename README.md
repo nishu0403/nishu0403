@@ -4,7 +4,7 @@ Year 2 BSc (Hons) Computer Systems Engineering, University of Sunderland at ISMT
 
 I build backend APIs and the Docker/CI plumbing around them. I'm learning React properly instead of pretending I already know it.
 
-![Proof so far: DeadlineDai 30 of 30 tests live, Chowkidar 24 overnight passes with Sonar gate passed, one Docker docs PR open](assets/stats.svg)
+![Proof so far: DeadlineDai 30 of 30 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
 
 ## Selected work
 
@@ -13,7 +13,7 @@ Hackathons, internships, and open-source programs for Nepali students, with dead
 Honest limits: free hosting sleeps, so first load can take about 50 seconds. Deadline-alert signup exists but emails aren't sending yet. The database isn't persistent yet, so that's next before I push it to more students.
 
 **[Chowkidar](https://github.com/nishu0403/chowkidar)** · WeMakeDevs Night Shift · 21/21 tests
-An overnight watchman for my own repos. Every 15 minutes it checks my live site, GitHub CI, and deadlines closing within a week. There's a README check too, but it only runs when `WATCH_DIR` points at a local clone — I never set that overnight, so it has not run for real yet. Deterministic checks gather evidence first; two local agents (Ollama qwen2.5:3b) only explain it, and an unknown check can never read as a quiet night. Honestly, the reviewer agent often got it wrong overnight, including denying two timeouts that were in its own evidence. The findings come from the checks, not the model, which is why the report still told the truth. My GPU crashed the model with a CUDA error, so it runs on CPU, and a pass still finishes in well under a minute. Kill it mid-pass and re-running with the same ID resumes from checkpoints; that saved my first real pass. Then it ran the full shift while I slept: Dec 22, 9:27 PM to Dec 23, 3:27 AM Nepal time, 24 passes, 0 failed, on commit `5779ac3`. Two passes recorded DeadlineDai timing out around 11:12 PM — the logs say timeout, they don't say why — and the site answered again by the next pass. My mentor caught me calling that a cold start before the judges could. SonarQube quality gate passes on the current main, commit `1eed044`. Submitting it to Night Shift today, Dec 23. Not submitted yet as I write this.
+An overnight watchman for my own repos. Every 15 minutes it checks my live site, GitHub CI, and deadlines closing within a week. There's a README check too, but it only runs when `WATCH_DIR` points at a local clone — I never set that overnight, so it has not run for real yet. Deterministic checks gather evidence first; two local agents (Ollama qwen2.5:3b) only explain it, and an unknown check can never read as a quiet night. Honestly, the reviewer agent often got it wrong overnight, including denying two timeouts that were in its own evidence. The findings come from the checks, not the model, which is why the report still told the truth. My GPU crashed the model with a CUDA error, so it runs on CPU, and a pass still finishes in well under a minute. Kill it mid-pass and re-running with the same ID resumes from checkpoints; that saved my first real pass. Then it ran the full shift while I slept: Dec 22, 9:27 PM to Dec 23, 3:27 AM Nepal time, 24 passes, 0 failed, on commit `5779ac3`. Problems were flagged in 2 of 24 passes: at 9:42 PM the GitHub CI request failed, so the real CI state was unknown, and at 11:12 PM the site and deadline requests timed out. I haven't confirmed either cause — my brother caught me calling it a cold start before the judges could. SonarQube quality gate passed on commit `1eed044`; the commits after it are README and run reports only. Built for Night Shift, but I didn't submit it before the Dec 23 deadline. The repo and the overnight logs are public anyway.
 
 **Recipe Collection REST API** · 25 tests
 Node, Express, SQLite. Full CRUD, Jest + Supertest, API docs. Coursework-sized, but tested like I meant it.
@@ -22,7 +22,7 @@ Smaller builds: Hugo site through GitHub Actions and Netlify CI/CD, a PHP/MySQL 
 
 ## Open source
 
-- **Docker** · [docker/docs #27013](https://github.com/docker/docs/pull/27013) · open, checks green, awaiting review. The retired cheatsheet PDF URL 404s; my PR redirects it to `/learn/` with the other retired `/get-started/` URLs. One line. First contribution to a company that size, not merged yet, and I won't call it merged until it is.
+- **Docker** · [docker/docs #27013](https://github.com/docker/docs/pull/27013) · closed Dec 23, not merged. I redirected a retired cheatsheet PDF URL that 404s; the maintainer closed it as not planned — the file was removed intentionally, so the 404 is the intended answer. One line, checks green, still the wrong fix. Lesson I paid a day for: ask whether the maintainer wants the change before building it. First contribution to a company that size, and I'm not dressing a closed PR up as anything else.
 - **Vercel** · [vercel/ai #26627](https://github.com/vercel/ai/issues/26627) · claim posted, waiting on a maintainer before I open the PR. Their contributing guide asks for that order, so I'm following it. The fix is ready on my side.
 - OWASP Nest is my GSoC 2027 target. Early days there.
 
@@ -36,7 +36,7 @@ Set up Dec 22: PortSwigger Academy, Burp Suite, HackerOne and Bugcrowd accounts.
 
 ## Now
 
-Submitting Chowkidar to Night Shift today, Dec 23. Then DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
+DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
 
 ## Contact
 

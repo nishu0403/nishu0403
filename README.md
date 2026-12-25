@@ -4,12 +4,12 @@ Year 2 BSc (Hons) Computer Systems Engineering, University of Sunderland at ISMT
 
 I build backend APIs and the Docker/CI plumbing around them. I'm learning React properly instead of pretending I already know it.
 
-![Proof so far: DeadlineDai 55 of 55 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
+![Proof so far: DeadlineDai 66 of 66 tests live, Chowkidar 24 overnight passes with Sonar gate passed, 21 of 21 Chowkidar tests](assets/stats.svg)
 
 ## Selected work
 
-**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 55/55 tests
-Hackathons, internships, and open-source programs for Nepali students, with deadlines in Nepal time. Every card answers the question listings usually hide: can someone in Nepal actually apply, and how would they get paid? I built it after nearly applying to final-year-only internships and learning PayPal can't receive money in Nepal. Those traps belong on the card, not in the fine print. 26 hand-checked listings so far. On Dec 24 I added a "check before you pay" checker behind it: paste a consultancy pitch and it flags the exact phrases that should stop you, with a STOP, CAUTION, or UNKNOWN verdict. It never says "safe" — a text scan can't know that, and pretending otherwise is how students lose money. The paste box is on the homepage now. What it still can't do is verify a consultancy's registration or an institute's accreditation, so those stay UNKNOWN in the verdict instead of getting a fake green light.
+**[DeadlineDai](https://deadlinedai.onrender.com)** · live · 66/66 tests
+Hackathons, internships, and open-source programs for Nepali students, with deadlines in Nepal time. Every card answers the question listings usually hide: can someone in Nepal actually apply, and how would they get paid? I built it after nearly applying to final-year-only internships and learning PayPal can't receive money in Nepal. Those traps belong on the card, not in the fine print. 26 hand-checked listings so far; I re-swept them on Dec 25 and two had already closed, which is exactly why the sweep exists. On Dec 24 I added a "check before you pay" checker behind it: paste a consultancy pitch and it flags the exact phrases that should stop you, with a STOP, CAUTION, or UNKNOWN verdict. It never says "safe" — a text scan can't know that, and pretending otherwise is how students lose money. The paste box is on the homepage now. What it still can't do is verify a consultancy's registration or an institute's accreditation, so those stay UNKNOWN in the verdict instead of getting a fake green light.
 Honest limits: free hosting sleeps, so first load can take about 50 seconds. Deadline-alert signup exists but emails aren't sending yet. The database isn't persistent yet, so that's next before I push it to more students.
 
 **[Chowkidar](https://github.com/nishu0403/chowkidar)** · WeMakeDevs Night Shift · 21/21 tests
@@ -22,6 +22,7 @@ Smaller builds: Hugo site through GitHub Actions and Netlify CI/CD, a PHP/MySQL 
 
 ## Open source
 
+- **Docker templates** · [Casz4/Docker-templates-4-beginners- #21](https://github.com/Casz4/Docker-templates-4-beginners-/pull/21) · merged Dec 25. A Node/Express + PostgreSQL starter for beginners: healthchecks on both services, app waits for the database, no real secrets committed. The maintainer's review caught two things I'd missed, a fallback database URL pointing at localhost inside Docker and Postgres bound to every interface. Fixed both the same morning and it merged that afternoon. Small repo, real review, my first merged PR.
 - **Docker** · [docker/docs #27013](https://github.com/docker/docs/pull/27013) · closed Dec 23, not merged. I redirected a retired cheatsheet PDF URL that 404s; the maintainer closed it as not planned — the file was removed intentionally, so the 404 is the intended answer. One line, checks green, still the wrong fix. Lesson I paid a day for: ask whether the maintainer wants the change before building it. First contribution to a company that size, and I'm not dressing a closed PR up as anything else.
 - **Vercel** · [vercel/ai #26627](https://github.com/vercel/ai/issues/26627) · claim posted, waiting on a maintainer before I open the PR. Their contributing guide asks for that order, so I'm following it. The fix is ready on my side.
 - OWASP Nest is my GSoC 2027 target. Early days there.
@@ -36,7 +37,7 @@ Set up Dec 22: PortSwigger Academy, Burp Suite, HackerOne and Bugcrowd accounts.
 
 ## Now
 
-DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. Applied for my own domain, pandeynishant.com.np, on Dec 24 — registry approval pending, so the portfolio site for it is being built while I wait. nishantpandey.com.np was already taken by another Nishant Pandey, which is fair enough. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
+DeadlineDai's persistent database and working deadline alerts, and more PortSwigger labs. Applied for my own domain, pandeynishant.com.np, on Dec 24. The registry sent it back on Dec 25 for a missing cover letter, so that goes back in signed before they release the name. The portfolio site for it is built and waiting. nishantpandey.com.np was already taken by another Nishant Pandey, which is fair enough. United Hacks V8 in January, DeveloperWeek after that. DSA practice when classes allow, which is less often than I'd like.
 
 ## Contact
 
